@@ -27,4 +27,3 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Get free Gemini API key at: https://aistudio.google.com
